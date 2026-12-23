@@ -1,8 +1,8 @@
 /* 1. Raw Flexoki Palette Tokens */
 :root {
-  --fx-paper:    #FFFCF0;
-  --fx-black:    #100F0F;
-  --fx-base-50:  #F2F0E5;
+  --fx-paper: #FFFCF0;
+  --fx-black: #100F0F;
+  --fx-base-50: #F2F0E5;
   --fx-base-100: #E6E4D9;
   --fx-base-150: #DAD8CE;
   --fx-base-200: #CECDC3;
@@ -16,59 +16,59 @@
   --fx-base-950: #1C1B1A;
 
   /* Semantic Light Theme (Default) */
-  --bg:       var(--fx-paper);
-  --bg-2:     var(--fx-base-50);
-  --ui:       var(--fx-base-100);
+  --bg: var(--fx-paper);
+  --bg-2: var(--fx-base-50);
+  --ui: var(--fx-base-100);
   --ui-hover: var(--fx-base-150);
-  --tx:       var(--fx-black);
+  --tx: var(--fx-black);
   --tx-muted: var(--fx-base-600);
   --tx-faint: var(--fx-base-300);
 
-  --accent:        #205EA6; /* blue-600: links & primary actions */
-  --accent-alt:    #24837B; /* cyan-600: badges / telemetry tags */
-  --accent-warn:   #BC5215; /* orange-600: safety callouts / CTAs */
+  --accent: #205EA6; /* blue-600: links & primary actions */
+  --accent-alt: #24837B; /* cyan-600: badges / telemetry tags */
+  --accent-warn: #BC5215; /* orange-600: safety callouts / CTAs */
   --accent-danger: #AF3029; /* red-600 */
-  --accent-ok:     #66800B; /* green-600 */
+  --accent-ok: #66800B; /* green-600 */
 
   /* Typography */
   --font-display: "Space Grotesk", system-ui, sans-serif;
-  --font-body:    "IBM Plex Sans", system-ui, sans-serif;
-  --font-mono:    "JetBrains Mono", ui-monospace, monospace;
+  --font-body: "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
 }
 
 /* Automatic Dark Mode (with optional manual override via data-theme) */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg:       var(--fx-black);
-    --bg-2:     var(--fx-base-950);
-    --ui:       var(--fx-base-900);
+    --bg: var(--fx-black);
+    --bg-2: var(--fx-base-950);
+    --ui: var(--fx-base-900);
     --ui-hover: var(--fx-base-850);
-    --tx:       var(--fx-base-200);
+    --tx: var(--fx-base-200);
     --tx-muted: var(--fx-base-500);
     --tx-faint: var(--fx-base-700);
 
-    --accent:        #4385BE; /* blue-400 */
-    --accent-alt:    #3AA99F; /* cyan-400 */
-    --accent-warn:   #DA702C; /* orange-400 */
+    --accent: #4385BE; /* blue-400 */
+    --accent-alt: #3AA99F; /* cyan-400 */
+    --accent-warn: #DA702C; /* orange-400 */
     --accent-danger: #D14D41; /* red-400 */
-    --accent-ok:     #879A39; /* green-400 */
+    --accent-ok: #879A39; /* green-400 */
   }
 }
 
 :root[data-theme="dark"] {
-  --bg:       var(--fx-black);
-  --bg-2:     var(--fx-base-950);
-  --ui:       var(--fx-base-900);
+  --bg: var(--fx-black);
+  --bg-2: var(--fx-base-950);
+  --ui: var(--fx-base-900);
   --ui-hover: var(--fx-base-850);
-  --tx:       var(--fx-base-200);
+  --tx: var(--fx-base-200);
   --tx-muted: var(--fx-base-500);
   --tx-faint: var(--fx-base-700);
 
-  --accent:        #4385BE;
-  --accent-alt:    #3AA99F;
-  --accent-warn:   #DA702C;
+  --accent: #4385BE;
+  --accent-alt: #3AA99F;
+  --accent-warn: #DA702C;
   --accent-danger: #D14D41;
-  --accent-ok:     #879A39;
+  --accent-ok: #879A39;
 }
 
 /* 2. Base Layout & Typography */
@@ -87,7 +87,8 @@ main {
   padding: 2rem 1.25rem;
 }
 
-h1, h2 {
+h1,
+h2 {
   font-family: var(--font-display);
   letter-spacing: -0.02em;
   line-height: 1.15;
@@ -111,7 +112,8 @@ a {
   text-underline-offset: 0.2em;
 }
 
-pre, code {
+pre,
+code {
   font-family: var(--font-mono);
   background: var(--bg-2);
   border: 1px solid var(--ui);
