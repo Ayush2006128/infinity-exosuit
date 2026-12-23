@@ -1,4 +1,4 @@
-import { Overview } from "./Overview";
+import { Overview } from "./pages/Overview";
 import "./index.css";
 
 export function App() {
