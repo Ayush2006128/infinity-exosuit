@@ -10,6 +10,7 @@
     "typecheck": "bun check"
   },
   "dependencies": {
+    "lucide-react": "^1.96.0",
     "react": "^19",
     "react-dom": "^19"
   },
