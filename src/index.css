@@ -82,7 +82,9 @@ body {
   font-size: 1.0625rem;
   line-height: 1.65;
   margin: 0;
-  transition: background-color 220ms ease, color 220ms ease;
+  transition:
+    background-color 220ms ease,
+    color 220ms ease;
 }
 
 main {
@@ -151,7 +153,9 @@ main {
   border-radius: 0.5rem;
   color: var(--tx-muted);
   text-decoration: none;
-  transition: background-color 180ms ease, color 180ms ease;
+  transition:
+    background-color 180ms ease,
+    color 180ms ease;
 }
 
 .sidebar-link:hover,
@@ -183,7 +187,9 @@ main {
   padding: 0.75rem clamp(1rem, 4vw, 3rem);
   border-bottom: 1px solid var(--ui);
   background: var(--bg);
-  transition: background-color 220ms ease, border-color 220ms ease;
+  transition:
+    background-color 220ms ease,
+    border-color 220ms ease;
 }
 
 .topbar-brand {
@@ -207,7 +213,9 @@ main {
   border-radius: 999px;
   background: var(--bg-2);
   color: var(--tx-muted);
-  transition: background-color 220ms ease, border-color 220ms ease;
+  transition:
+    background-color 220ms ease,
+    border-color 220ms ease;
 }
 
 .search-field:focus-within {
@@ -240,7 +248,9 @@ main {
   background: var(--bg-2);
   color: var(--tx);
   cursor: pointer;
-  transition: background-color 180ms ease, border-color 180ms ease,
+  transition:
+    background-color 180ms ease,
+    border-color 180ms ease,
     color 180ms ease;
 }
 
@@ -281,7 +291,9 @@ main {
   color: var(--tx);
   line-height: 1.35;
   text-decoration: none;
-  transition: background-color 180ms ease, color 180ms ease;
+  transition:
+    background-color 180ms ease,
+    color 180ms ease;
 }
 
 .page-control:hover {

@@ -12,7 +12,9 @@ import "./index.css";
 export function App() {
   const isMobile = () => window.matchMedia("(max-width: 700px)").matches;
   const [systemTheme, setSystemTheme] = useState<"light" | "dark">(() =>
-    window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light",
+    window.matchMedia("(prefers-color-scheme: dark)").matches
+      ? "dark"
+      : "light",
   );
   const [themeOverride, setThemeOverride] = useState<"light" | "dark" | null>(
     null,
@@ -70,8 +72,7 @@ export function App() {
   useEffect(() => {
     const isEditable = (target: EventTarget | null) =>
       target instanceof HTMLElement &&
-      (target.isContentEditable ||
-        target.matches("input, textarea, select"));
+      (target.isContentEditable || target.matches("input, textarea, select"));
 
     const handleKeyDown = (event: KeyboardEvent) => {
       if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "b") {
@@ -80,7 +81,12 @@ export function App() {
         return;
       }
 
-      if (event.ctrlKey || event.metaKey || event.altKey || isEditable(event.target)) {
+      if (
+        event.ctrlKey ||
+        event.metaKey ||
+        event.altKey ||
+        isEditable(event.target)
+      ) {
         return;
       }
 
@@ -118,9 +124,7 @@ export function App() {
           onToggleTheme={() =>
             setThemeOverride(theme === "dark" ? "light" : "dark")
           }
-          onToggleSidebar={() =>
-            setSidebarVisible((visible) => !visible)
-          }
+          onToggleSidebar={() => setSidebarVisible((visible) => !visible)}
           sidebarVisible={sidebarVisible}
           onNavigate={navigate}
         />

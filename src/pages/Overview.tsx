@@ -19,9 +19,27 @@ function Overview() {
         PINNs are to be retrained with the user's specific sEMG data to improve
         accuracy and adaptability over time. In some diseases, the muscles may
         experience fatigue or weakness over time, which can affect the sEMG
-        signals and the performance of the exosuit. To address this, the exosuit
-        can be designed to adapt to changes in the user's muscle signals and
-        adjust its assistance accordingly.
+        signals ane the performance of the exosuit. The suit runs silent
+        recalibration automatically to address it.
+      </p>
+      <h4 className="eyebrow">Tech-Stack</h4>
+      <p>
+        Infinity Exosuit project will use various technologies and tools to
+        achieve its goals. Some of the key components of the tech-stack include:
+      </p>
+      <ul>
+        <li>Surface Electromyography (sEMG) sensors</li>
+        <li>Actuators</li>
+        <li>LiDAR, IMU, Accelerometer, and Gyroscope sensors</li>
+        <li>Physics-Informed Neural Networks (PINNs)</li>
+        <li>Microcontrollers and embedded systems</li>
+        <li>Wireless communication protocols</li>
+        <li>Battery management systems</li>
+        <li>Software development frameworks and libraries</li>
+      </ul>
+      <p>
+        For detailed information about which technologies used when please refer
+        to the <a href="/track">Project Track</a> page.
       </p>
     </div>
   );
