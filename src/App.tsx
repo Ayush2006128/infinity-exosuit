@@ -9,6 +9,36 @@ import { Topbar } from "./components/Topbar";
 import { pages } from "./navigation";
 import "./index.css";
 
+const defaultPageMetadata = {
+  title: "Infinity Exosuit | Assistive Mobility Project",
+  description:
+    "Infinity Exosuit is a conceptual powered exoskeleton project exploring sEMG, physics-informed neural networks, and assistive mobility.",
+  robots: "index, follow",
+};
+
+const pageMetadata: Record<
+  string,
+  { title: string; description: string; robots: string }
+> = {
+  "/": defaultPageMetadata,
+  "/about": {
+    title: "About | Infinity Exosuit",
+    description:
+      "Learn about the motivation behind the Infinity Exosuit assistive mobility project and its creator.",
+    robots: "index, follow",
+  },
+  "/track": {
+    title: "Project Track | Infinity Exosuit",
+    description: "Project development updates for Infinity Exosuit.",
+    robots: "noindex, follow",
+  },
+  "/engage": {
+    title: "Get Involved | Infinity Exosuit",
+    description: "Ways to get involved with the Infinity Exosuit project.",
+    robots: "noindex, follow",
+  },
+};
+
 export function App() {
   const isMobile = () => window.matchMedia("(max-width: 700px)").matches;
   const [systemTheme, setSystemTheme] = useState<"light" | "dark">(() =>
@@ -32,6 +62,11 @@ export function App() {
     Overview,
     Track,
   }[currentPage];
+  const metadata = pageMetadata[currentPath] ?? {
+    title: defaultPageMetadata.title,
+    description: defaultPageMetadata.description,
+    robots: "noindex, follow",
+  };
 
   const navigate = (path: string) => {
     if (path !== currentPath) {
@@ -58,6 +93,36 @@ export function App() {
       delete document.documentElement.dataset.theme;
     }
   }, [themeOverride]);
+
+  useEffect(() => {
+    document.title = metadata.title;
+    document.querySelector('meta[name="description"]')?.setAttribute(
+      "content",
+      metadata.description,
+    );
+    document.querySelector('meta[name="robots"]')?.setAttribute(
+      "content",
+      metadata.robots,
+    );
+    document.querySelector('meta[property="og:title"]')?.setAttribute(
+      "content",
+      metadata.title,
+    );
+    document.querySelector('meta[property="og:description"]')?.setAttribute(
+      "content",
+      metadata.description,
+    );
+
+    let canonical = document.querySelector<HTMLLinkElement>(
+      'link[rel="canonical"]',
+    );
+    if (!canonical) {
+      canonical = document.createElement("link");
+      canonical.rel = "canonical";
+      document.head.append(canonical);
+    }
+    canonical.href = new URL(currentPath, window.location.origin).href;
+  }, [currentPath, metadata]);
 
   useEffect(() => {
     const handlePopState = () => {
