@@ -339,6 +339,52 @@ h3 {
   color: var(--accent-alt);
 }
 
+.overview-page {
+  max-width: 64rem;
+}
+
+.overview-page h1 {
+  margin-bottom: 0.35rem;
+}
+
+.overview-page h2 {
+  margin-top: 0;
+  color: var(--tx-muted);
+  font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+  font-weight: 500;
+}
+
+.overview-page h3 {
+  margin: 2.25rem 0 0.75rem;
+}
+
+.overview-page h4 {
+  margin: 2.25rem 0 0.75rem;
+}
+
+.overview-page p,
+.overview-page li {
+  line-height: 1.75;
+}
+
+.overview-page ul {
+  margin: 0.75rem 0 1.25rem;
+  padding-left: 1.25rem;
+}
+
+.about-page {
+  max-width: 64rem;
+}
+
+.about-page h1 {
+  margin-bottom: 1.25rem;
+}
+
+.about-page p {
+  margin-bottom: 1.25rem;
+  line-height: 1.75;
+}
+
 a {
   color: var(--accent);
   text-underline-offset: 0.2em;

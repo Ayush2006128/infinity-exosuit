@@ -1,27 +1,45 @@
 function About() {
   return (
-    <div>
+    <div className="about-page">
       <h1>About Me</h1>
       <p>
         Hi, I'm Ayush, a passionate software developer with a keen interest in
         building innovative solutions. I specialize in web development and have
         experience working with various technologies and frameworks. My goal is
         to create impactful applications that enhance user experiences and solve
-        real-world problems.
-        <strong>I am not a hardware engineer.</strong> I once saw a video of EMG
-        sensors by a youtuber and thought that it would be very useful for me if
-        it can detect small signals from muscles and somehow use that to predict
-        what the user wants to do and amplify their intent so that they can do
-        things that are normally impossible for locomotor disability patients.
-        As an SMA patient, I have a personal connection to this problem and I
-        want to use my skills to make a difference in the lives of people like
-        me. Much of the engineering is just a data science problem, and as a
-        data science student it is a perfect opportunity for me to apply my
-        knowledge and skills to a real-world problem. But I am not a hardware
-        engineer, so I need to collaborate with hardware engineers to make this
-        project a reality. If you are a hardware engineer and are interested in
-        collaborating with me on this project, please reach out to me. I would
-        love to work with you and make this vision a reality.
+        real-world problems. I am a student at <strong>IIT Madras</strong>.
+      </p>
+      <p>
+        <strong>I am not a hardware engineer.</strong> I once watched a YouTube
+        video about EMG sensors and realized that small muscle signals might be
+        used to predict a user's intent and amplify it, helping people with{" "}
+        <a
+          href="https://en.wikipedia.org/wiki/Physical_disability"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          locomotor disabilities
+        </a>{" "}
+        perform movements that would otherwise be difficult or impossible.
+      </p>
+      <p>
+        I have{" "}
+        <a
+          href="https://en.wikipedia.org/wiki/Spinal_muscular_atrophy"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          SMA Type 3
+        </a>
+        , so this project has a deeply personal connection for me. As a data
+        science student, I see much of the engineering challenge as an
+        opportunity to apply my knowledge to a real-world problem. I want to use
+        my skills to improve the lives of people like me.
+      </p>
+      <p>
+        Because I am not a hardware engineer, I need to collaborate with hardware
+        engineers to turn this vision into reality. If you are interested in
+        contributing, please reach out. I would love to work with you.
       </p>
     </div>
   );
