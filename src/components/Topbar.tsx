@@ -30,10 +30,6 @@ export function Topbar({
       >
         Infinity Exosuit
       </a>
-      <label className="search-field">
-        <Search aria-hidden="true" size={18} />
-        <input type="search" placeholder="Search" aria-label="Search" />
-      </label>
       <button
         className="icon-button"
         type="button"
@@ -45,6 +41,10 @@ export function Topbar({
       >
         <Menu aria-hidden="true" size={20} />
       </button>
+      <label className="search-field">
+        <Search aria-hidden="true" size={18} />
+        <input type="search" placeholder="Search" aria-label="Search" />
+      </label>
       <button
         className="icon-button"
         type="button"
